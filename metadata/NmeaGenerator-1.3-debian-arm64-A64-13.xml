@@ -2,7 +2,7 @@
 <!--  -->
 <plugin version="1">
   <name> NmeaGenerator </name>
-  <version> 1.3.1+1482.f452cba </version>
+  <version> 1.3.1+1492.feca585 </version>
   <release> 0 </release>
   <summary> NMEA sentence generator for testing and debugging </summary>
 
@@ -17,6 +17,6 @@
   <target>debian-arm64</target>
   <target-version>13</target-version>
   <target-arch>arm64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/nmeagenerator-alpha/raw/names/NmeaGenerator-1.3-debian-arm64-A64-13-tarball/versions/1.3.1+1482.f452cba/NmeaGenerator-1.3.1+1482.f452cba_debian-arm64-13-arm64.tar.gz </tarball-url>
-  <tarball-checksum> a9e0d5bf62d6d93e5ec48dd44561bb8aff59e1670c6ad2f188caf89253f421e0 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/nmeagenerator-alpha/raw/names/NmeaGenerator-1.3-debian-arm64-A64-13-tarball/versions/1.3.1+1492.feca585/NmeaGenerator-1.3.1+1492.feca585_debian-arm64-13-arm64.tar.gz </tarball-url>
+  <tarball-checksum> d00fe67055f70af3446b0413b08810edf34c32a942bdcf68ca466ca41c5174b8 </tarball-checksum>
 </plugin>
