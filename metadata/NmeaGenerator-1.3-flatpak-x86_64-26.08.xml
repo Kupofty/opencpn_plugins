@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/Kupofty/NmeaGenerator_pi/1490 -->
+<!-- https://circleci.com/gh/Kupofty/NmeaGenerator_pi/1502 -->
 <plugin version="1">
   <name> NmeaGenerator </name>
-  <version> 1.3.1+1490.f452cba </version>
+  <version> 1.3.1+1502.feca585 </version>
   <release> 0 </release>
   <summary> NMEA sentence generator for testing and debugging </summary>
 
@@ -17,6 +17,6 @@
   <target>flatpak-x86_64</target>
   <target-version>26.08</target-version>
   <target-arch>x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/nmeagenerator-alpha/raw/names/NmeaGenerator-1.3-flatpak-x86_64-26.08-tarball/versions/1.3.1+1490.f452cba/NmeaGenerator-1.3.1+1490.f452cba_flatpak-x86_64-26.08-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> e57669b180581366ed02102d76247b66c310ae88cd4c011319b827ae0f6599f7 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/nmeagenerator-alpha/raw/names/NmeaGenerator-1.3-flatpak-x86_64-26.08-tarball/versions/1.3.1+1502.feca585/NmeaGenerator-1.3.1+1502.feca585_flatpak-x86_64-26.08-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> bba2d34af50cad03160138046f07684b6b007a28e502496de2fa2713631430c7 </tarball-checksum>
 </plugin>
