@@ -2,11 +2,11 @@
 <!--  -->
 <plugin version="1">
   <name> AisLive </name>
-  <version> 1.1.1+972.8291ad1 </version>
+  <version> 1.1.1+985.1a98833 </version>
   <release> 0 </release>
   <summary> Online AIS Stream </summary>
 
-  <api-version> 1.20 </api-version>
+  <api-version> 1.18 </api-version>
   <open-source> yes </open-source>
   <author> Kupofty </author>
   <source> https://github.com/Kupofty/AisLive_pi </source>
@@ -17,6 +17,6 @@
   <target>debian-arm64</target>
   <target-version>12</target-version>
   <target-arch>arm64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/aislive-alpha/raw/names/AisLive-1.1-debian-arm64-A64-12-tarball/versions/1.1.1+972.8291ad1/AisLive-1.1.1+972.8291ad1_debian-arm64-12-arm64.tar.gz </tarball-url>
-  <tarball-checksum> 965b96f543e59f5a004cada4ac0d524d48ba2f35c8e60e850b13d7899edbcfca </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/aislive-alpha/raw/names/AisLive-1.1-debian-arm64-A64-12-tarball/versions/1.1.1+985.1a98833/AisLive-1.1.1+985.1a98833_debian-arm64-12-arm64.tar.gz </tarball-url>
+  <tarball-checksum> 765eb8d762682a92f3ed7d0429926c84cea080d4fb51a58341210208a3ce2f1b </tarball-checksum>
 </plugin>
