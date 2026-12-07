@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/Kupofty/AisLive_pi/978 -->
+<!-- https://circleci.com/gh/Kupofty/AisLive_pi/997 -->
 <plugin version="1">
   <name> AisLive </name>
-  <version> 1.1.1+978.1a98833 </version>
+  <version> 1.1.1+997.078b03c </version>
   <release> 0 </release>
   <summary> Online AIS Stream </summary>
 
-  <api-version> 1.18 </api-version>
+  <api-version> 1.20 </api-version>
   <open-source> yes </open-source>
   <author> Kupofty </author>
   <source> https://github.com/Kupofty/AisLive_pi </source>
@@ -17,6 +17,6 @@
   <target>darwin-wx32</target>
   <target-version>10</target-version>
   <target-arch>arm64;x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/aislive-alpha/raw/names/AisLive-1.1-darwin-wx32-universal-10-tarball/versions/1.1.1+978.1a98833/AisLive-1.1.1+978.1a98833_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> 403842c3035fd8047a2d3932ecf918f686c1735695d860993537afad9b013fbf </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/aislive-alpha/raw/names/AisLive-1.1-darwin-wx32-universal-10-tarball/versions/1.1.1+997.078b03c/AisLive-1.1.1+997.078b03c_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> 79b5e553d658a31157cda6c8282257be048191e790c859673e06dcad8c0eafe5 </tarball-checksum>
 </plugin>
