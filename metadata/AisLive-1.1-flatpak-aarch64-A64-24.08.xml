@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/Kupofty/AisLive_pi/1011 -->
+<!-- https://circleci.com/gh/Kupofty/AisLive_pi/1019 -->
 <plugin version="1">
   <name> AisLive </name>
-  <version> 1.1.1+1011.078b03c </version>
+  <version> 1.1.1+1019.078b03c </version>
   <release> 0 </release>
   <summary> Online AIS Stream </summary>
 
@@ -17,6 +17,6 @@
   <target>flatpak-aarch64</target>
   <target-version>24.08</target-version>
   <target-arch>aarch64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/aislive-alpha/raw/names/AisLive-1.1-flatpak-aarch64-A64-24.08-tarball/versions/1.1.1+1011.078b03c/AisLive-1.1.1+1011.078b03c_flatpak-aarch64-24.08-aarch64.tar.gz </tarball-url>
-  <tarball-checksum> de57b74d81709c35fc6c64e2deded30d54fb1c21cb8043b04b48d11ed5ff572b </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/aislive-alpha/raw/names/AisLive-1.1-flatpak-aarch64-A64-24.08-tarball/versions/1.1.1+1019.078b03c/AisLive-1.1.1+1019.078b03c_flatpak-aarch64-24.08-aarch64.tar.gz </tarball-url>
+  <tarball-checksum> 036a2c00746b1bb77fed7334e338094f263bdda526797bf4fcb387268f263892 </tarball-checksum>
 </plugin>
