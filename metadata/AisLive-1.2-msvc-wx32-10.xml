@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- https://ci.appveyor.com/project/Kupofty/aislive-pi/builds/55359019 -->
+<plugin version="1">
+  <name> AisLive </name>
+  <version> 1.2.0+102.3c506a0 </version>
+  <release> 0 </release>
+  <summary> Online AIS Stream </summary>
+
+  <api-version> 1.20 </api-version>
+  <open-source> yes </open-source>
+  <author> Kupofty </author>
+  <source> https://github.com/Kupofty/AisLive_pi </source>
+  <info-url> https://kupofty.github.io/AisLive_pi/aislive_plugin/index.html </info-url>
+
+  <description> Connects to the OpenWaters.io AIS stream and fetches live AIS targets over the internet for display in OpenCPN </description>
+
+  <target>msvc-wx32</target>
+  <target-version>10</target-version>
+  <target-arch>x86</target-arch>
+  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/aislive-alpha/raw/names/AisLive-1.2-msvc-wx32-10-tarball/versions/1.2.0+102.3c506a0/AisLive-1.2.0+102.3c506a0_msvc-wx32-10-x86.tar.gz </tarball-url>
+  <tarball-checksum> b63ba4ff6c9ec6c3482b7724bfc8fb95c7958623555594666519a8d3f59acecf </tarball-checksum>
+</plugin>
