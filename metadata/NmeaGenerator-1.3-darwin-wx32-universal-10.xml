@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://circleci.com/gh/Kupofty/NmeaGenerator_pi/1507 -->
+<!-- https://circleci.com/gh/Kupofty/NmeaGenerator_pi/1525 -->
 <plugin version="1">
   <name> NmeaGenerator </name>
-  <version> 1.3.1+1507.739e3d3 </version>
+  <version> 1.3.1+1525.7dfe27a </version>
   <release> 0 </release>
   <summary> NMEA sentence generator for testing and debugging </summary>
 
@@ -17,6 +17,6 @@
   <target>darwin-wx32</target>
   <target-version>10</target-version>
   <target-arch>arm64;x86_64</target-arch>
-  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/nmeagenerator-alpha/raw/names/NmeaGenerator-1.3-darwin-wx32-universal-10-tarball/versions/1.3.1+1507.739e3d3/NmeaGenerator-1.3.1+1507.739e3d3_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
-  <tarball-checksum> 2e838b9d9b37606cac6f0ab15cfbb0be33a74dc215a1aba8974356aa279d6aa6 </tarball-checksum>
+  <tarball-url> https://dl.cloudsmith.io/public/kupoftyopencpn/nmeagenerator-alpha/raw/names/NmeaGenerator-1.3-darwin-wx32-universal-10-tarball/versions/1.3.1+1525.7dfe27a/NmeaGenerator-1.3.1+1525.7dfe27a_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
+  <tarball-checksum> ebbc481c2b3175720bc1ec26ae5a853658e9e606d9d9401ae293aa49254236ec </tarball-checksum>
 </plugin>
